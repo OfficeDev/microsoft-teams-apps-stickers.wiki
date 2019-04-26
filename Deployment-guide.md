@@ -26,7 +26,7 @@ Register two Azure AD applications in your tenant’s directory: one for the mes
     1. **Supported account types**: Select "Account in this organizational directory only"
     1. Leave the "Redirect URI" field blank.
 
-![Azure AD app registration page](images/register_aad_application.png)
+    ![Azure AD app registration page](images/register_aad_application.png)
 
 3. Click on the "Register" button.
 
@@ -34,7 +34,7 @@ Register two Azure AD applications in your tenant’s directory: one for the mes
     * Application (client) ID
     * Directory (tenant) ID
 
-![Azure AD app overview page](images/aad_application_overview.png)
+    ![Azure AD app overview page](images/aad_application_overview.png)
 
 5. Go back to “App registrations (Preview)”, then repeat steps 2-4 to create another Azure AD application for the configuration app. We advise appending “Configuration” to the name of this app; for example, “Contoso Stickers Configuration”.
 
@@ -46,13 +46,13 @@ At this point you have 3 unique GUIDs:
 
 1. Click on the "Deploy to Azure" button below.
 
-[![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-stickers-app2%2Fmaster%2Fdeployment%2Fazuredeploy.json)
+    [![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-stickers-app2%2Fmaster%2Fdeployment%2Fazuredeploy.json)
 
 2. When prompted, log in to your Azure subscription.
 
 3. Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
 
-![Custom deployment page](images/custom_deployment.png)
+    ![Custom deployment page](images/custom_deployment.png)
 
 4. Select a subscription and resource group.
     * We recommend creating a new resource group.
@@ -91,11 +91,11 @@ At this point you have 3 unique GUIDs:
     1. **Type**: Web
     1. **Redirect URI**: Location (URL) of your configuration app. This is the URL from Step 3.1.
 
-![Redirect URIs section of app registration page](images/configuration_auth_1.png)
+    ![Redirect URIs section of app registration page](images/configuration_auth_1.png)
 
 5. Under "Implicit grant", check "ID tokens".
 
-![Implicit grant section of app registration page](images/configuration_auth_2.png)
+    ![Implicit grant section of app registration page](images/configuration_auth_2.png)
 
 6. Click “Save” to commit your changes.
 
@@ -109,15 +109,15 @@ Upload your custom stickers. To get you started, we have a set of sample sticker
 
 3. For each sticker:
     1. Click on "Add new".
-    ![Sticker configuration home page](images/stickers_configuration_home.png)
+        ![Sticker configuration home page](images/stickers_configuration_home.png)
     2. Click on “Choose file” and select the image.
     3. Update name and keywords. Keywords should be separated by commas.
     4. Click on “Create” to save the image.
-    ![Create sticker page](images/stickers_configuration_add.png)
+        ![Create sticker page](images/stickers_configuration_add.png)
 
 4.	When you’re done adding stickers, click on “Update messaging extension” so that your changes are reflected in the messaging extension.
 
-![Update messaging extension](images/stickers_configuration_publish.png)
+    ![Update messaging extension](images/stickers_configuration_publish.png)
 
 ## Step 5: Create the Teams app package
 
@@ -148,4 +148,4 @@ Upload your custom stickers. To get you started, we have a set of sample sticker
 
 ## Troubleshooting
 
-Please see our [Troubleshooting](Troubleshooting-deployment) page.
+Please see our [Troubleshooting](Troubleshooting) page.
