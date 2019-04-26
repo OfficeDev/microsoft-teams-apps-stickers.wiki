@@ -126,15 +126,15 @@ Upload your custom stickers. To get you started, we have a set of sample sticker
 2.	Change the “botId” to your messaging extension’s application ID. This is the same GUID that you entered in the template under “Messaging Extension App Id”.
 
 3. Change the fields in the manifest to values appropriate for your organization.
-    * `developer.name` (https://docs.microsoft.com/en-us/microsoftteams/platform/resources/schema/manifest-schema#developer)
+    * `developer.name` ([What's this?](https://docs.microsoft.com/en-us/microsoftteams/platform/resources/schema/manifest-schema#developer))
     * `developer.websiteUrl`
     * `developer.privacyUrl`
     * `developer.termsOfUseUrl`
-    * `name.short` (https://docs.microsoft.com/en-us/microsoftteams/platform/resources/schema/manifest-schema#name)
-    * `description.short` (https://docs.microsoft.com/en-us/microsoftteams/platform/resources/schema/manifest-schema#description)
+    * `name.short` ([What's this?](https://docs.microsoft.com/en-us/microsoftteams/platform/resources/schema/manifest-schema#name))
+    * `description.short` ([What's this?](https://docs.microsoft.com/en-us/microsoftteams/platform/resources/schema/manifest-schema#description))
     * `description.full`
 
-4. Create a ZIP package with `manifest.json`, `color.png`, and `outline.png`. This is your Teams app package.
+4. Create a ZIP package with `manifest.json`, `color.png`, and `outline.png`. The two image files are the icons for your app in Teams. You can customize your app even more by replacing them with other images, as long as they meet the [app icon guidelines](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-package#icons).
     * Make sure that the 3 files are the *top level* of the ZIP package, with no nested folders.
     ![Teams app package ZIP file](images/app_package_zip.png)
 
@@ -146,4 +146,6 @@ Upload your custom stickers. To get you started, we have a set of sample sticker
 
 2.	You can also upload it to your tenant app catalog, so that it available for everyone in your tenant to install: https://docs.microsoft.com/en-us/microsoftteams/tenant-apps-catalog-teams
 
-Have fun sharing custom stickers!
+## Troubleshooting
+
+Please see our [Troubleshooting](Troubleshooting-deployment) page.

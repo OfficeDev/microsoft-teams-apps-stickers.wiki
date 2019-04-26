@@ -2,7 +2,7 @@
 
 ![Custom Stickers in action](images/CustomStickers.gif)
 
+* [Solution overview](Solution-overview)
 * Deploying the app
     * [Deployment guide](Deployment-guide)
     * [Troubleshooting](Troubleshooting-deployment)
-* [Solution overview](Solution-overview)
