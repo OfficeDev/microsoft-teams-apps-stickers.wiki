@@ -32,21 +32,7 @@ You don't see the entry points to upload an app, either [using the Store](https:
 
 This is most likely because sideloading of external apps is not enabled in your tenant. See https://docs.microsoft.com/en-us/microsoftteams/admin-settings.
 
-### 2. Error while extracting package
-![Error extracting package](images/manifest_json_notfound.png)
-
-```
-Error while reading manifest.json
-
-Error while extracting package: Please ensure there are no folders in your app package and that your app package contains only the manifest.json and the two required icon files at its root level.
-```
-
-Teams could not find the `manifest.json` or the two required icon files in the app package.
-
-#### Fix
-Follow the tips for this error in the [Teams documentation](https://docs.microsoft.com/en-us/microsoftteams/platform/troubleshoot/troubleshoot#error-while-reading-manifestjson).
-
-### 3. Error while reading manifest.json
+### 2. Error while reading manifest.json
 ![Error while reading manifest.json](images/manifest_json_error.png)
 
 ```
