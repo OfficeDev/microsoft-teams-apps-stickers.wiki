@@ -18,4 +18,4 @@ The configuration app is a standard [ASP.NET MVC 5](https://docs.microsoft.com/e
 
 The configuration app offers Create/Read/Update/Delete (CRUD) operations on the set of stickers. When the admin is satisfied with the set of stickers to return, she updates the stickers configuration file used by the messaging extension by pressing a button in the web app.
 
-> **NOTE**: When a sticker is deleted from the configuration app, the sticker image remains in the blob store, so that existing messages that were sent with that image continue to work.## Data inventory
+> **NOTE**: When a sticker is deleted from the configuration app, the sticker image remains in the blob store, so that existing messages that were sent with that image continue to work.
