@@ -18,21 +18,4 @@ The configuration app is a standard [ASP.NET MVC 5](https://docs.microsoft.com/e
 
 The configuration app offers Create/Read/Update/Delete (CRUD) operations on the set of stickers. When the admin is satisfied with the set of stickers to return, she updates the stickers configuration file used by the messaging extension by pressing a button in the web app.
 
-> **NOTE**: When a sticker is deleted from the configuration app, the sticker image remains in the blob store, so that existing messages that were sent with that image continue to work.
-
-## Telemetry
-
-The messaging extension and configuration web app log telemetry to [Azure Application Insights](https://azure.microsoft.com/en-us/services/monitor/). You can go to the Application Insights blade of the Azure Function and Azure App Service to view basic telemetry about your services, such as requests, failures, and dependency errors.
-
-The messaging extension also integrates with Application Insights to gather bot activity analytics, as described [here](https://blog.botframework.com/2019/03/21/bot-analytics-behind-the-scenes/).
-
-Finally, the messaging extension logs a `UserActivity` custom event for each activity that it receives. The event has the following properties:
-* Basic activity info: `ActivityId`, `ActivityType`, `ActivityName`
-* Basic user info: `UserAadObjectId`
-* Context of how it was invoked: `ConversationType`, `TeamId`, `SourceName`
-* Teams client info: `Locale`, `Platform`
-
-From this information you can calculate key metrics:
-* How many unique active users (MAU, DAU)?
-* How are users invoking the messaging extension?
-* Which teams (team IDs) use custom stickers the most?
+> **NOTE**: When a sticker is deleted from the configuration app, the sticker image remains in the blob store, so that existing messages that were sent with that image continue to work.## Data inventory

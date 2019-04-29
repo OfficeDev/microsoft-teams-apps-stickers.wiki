@@ -3,6 +3,8 @@
 ![Custom Stickers in action](images/CustomStickers.gif)
 
 * [Solution overview](Solution-overview)
+    * [Data stores](Data-stores)
+    * [Telemetry](Telemetry)
 * Deploying the app
     * [Deployment guide](Deployment-guide)
     * [Troubleshooting](Troubleshooting)
