@@ -83,7 +83,7 @@ At this point you have 3 unique GUIDs:
 
 1.	Note the location of the configuration app that you deployed, which is `https://[BaseResourceName]-config.azurewebites.net`. For example, if you chose “contosostickers” as the base name, the configuration app will be at `https://contosostickers-config.azurewebsites.net`.
 
-2.	Go to the Application Registrations page at https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredAppsPreview. Select the configuration app that you created in Step 1.5.
+2.	Go back to the “App registrations” page at https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredAppsPreview. Select the configuration app that you created in Step 1.5.
 
 3.	Under “Manage”, click on “Authentication” to bring up authentication settings.
 
