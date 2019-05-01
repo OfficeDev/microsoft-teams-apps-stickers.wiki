@@ -9,7 +9,7 @@ All these resources are created in your Azure subscription. None are hosted dire
 
 ### Blob
 The blob storage contains:
-* Images for the custom stickers. Both active stickers (that is, those returned by messaging extension) and inactive/soft deleted stickers are in the blob storage. The images are named using generated GUIDs.
+* Images for the custom stickers. Both active stickers (that is, those returned by the messaging extension) and inactive/soft deleted stickers are in the blob storage. The images are named using generated GUIDs.
 * JSON configuration file (`stickers.json`) that defines which images are returned by the messaging extension.
 
 The images and configuration file are located in a single container. The name of the container is controlled by the `StickersBlobContainerName` app setting, which is set to "`stickers`" by default.
