@@ -111,7 +111,7 @@ Upload your custom stickers. To get you started, we have a set of sample sticker
     1. Click on "Add new".
         ![Sticker configuration home page](images/stickers_configuration_home.png)
     2. Click on “Choose file” and select the image.
-    3. Update name and keywords. Keywords should be separated by commas.
+    3. Update the name and keywords. Keywords should be separated by commas.
     4. Click on “Create” to save the image.
         ![Create sticker page](images/stickers_configuration_add.png)
 
