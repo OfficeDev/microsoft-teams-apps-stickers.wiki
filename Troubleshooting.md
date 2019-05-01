@@ -10,7 +10,7 @@ The subscription is not registered for the resource type 'components' in the reg
 This happens when Application Insights is not available in the Azure datacenter location where you chose to create the app.
 
 #### Fix
-Create the resource group in a location where Application Insights is available. For an up-to-date list of these locations, refer to https://azure.microsoft.com/en-us/global-infrastructure/services/?products=monitor, under "Log Analytics".
+Create the resource group in a location where Application Insights is available. For an up-to-date list of these locations, refer to https://azure.microsoft.com/en-us/global-infrastructure/services/?products=monitor, under "Application Insights".
 
 ### 2. App service name already exists
 ![Error when app service name is not available](images/troubleshooting_appservice_conflict.png)
