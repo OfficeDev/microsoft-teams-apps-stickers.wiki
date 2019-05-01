@@ -19,7 +19,7 @@ To begin, you will need:
 
 Register two Azure AD applications in your tenant’s directory: one for the messaging extension, and another for the configuration app.
 
-1. Log in to the Azure Portal for your subscription, and go to the “App registrations (Preview)” blade at https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredAppsPreview.
+1. Log in to the Azure Portal for your subscription, and go to the “App registrations” blade at https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredAppsPreview.
 
 2. Click on "New registration", and create an Azure AD application.
     1. **Name**: The name of your Teams app. For example, "Contoso Stickers".
@@ -36,7 +36,7 @@ Register two Azure AD applications in your tenant’s directory: one for the mes
 
     ![Azure AD app overview page](images/aad_application_overview.png)
 
-5. Go back to “App registrations (Preview)”, then repeat steps 2-4 to create another Azure AD application for the configuration app. We advise appending “Configuration” to the name of this app; for example, “Contoso Stickers Configuration”.
+5. Go back to “App registrations”, then repeat steps 2-4 to create another Azure AD application for the configuration app. We advise appending “Configuration” to the name of this app; for example, “Contoso Stickers Configuration”.
 
 At this point you have 3 unique GUIDs:
 * Two application (client) IDs: one for the messaging extension, and another for the configuration app
@@ -56,7 +56,7 @@ At this point you have 3 unique GUIDs:
 
 4. Select a subscription and resource group.
     * We recommend creating a new resource group.
-    * The resource group location MUST be in a datacenter that supports Application Insights. For an up-to-date list, refer to https://azure.microsoft.com/en-us/global-infrastructure/services/?products=monitor, under "Log Analytics".
+    * The resource group location MUST be in a datacenter that supports Application Insights. For an up-to-date list, refer to https://azure.microsoft.com/en-us/global-infrastructure/services/?products=monitor, under "Application Insights".
 
 5. Enter a "Base Resource Name", which the template uses to generate names for the other resources.
     * The app service names `[Base Resource Name]` and `[Base Resource Name]-config` must be available. For example, if you select `contosostickers` as the base name, the names `contosostickers` and `contosostickers-config` must be free; otherwise, the deployment will fail with a Conflict error.
