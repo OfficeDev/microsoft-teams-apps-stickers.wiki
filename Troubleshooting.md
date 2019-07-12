@@ -24,6 +24,7 @@ This happens when Azure web apps with the name `[BaseResourceName]` or `[BaseRes
 #### Fix
 Choose a different "Base Resource Name". You can check if your desired name is available by going to the page to [create a new web app](https://portal.azure.com/#create/Microsoft.WebSite) in the Azure Portal. Enter your desired name in the "App name" field. An error message will appear if the name you have chosen is taken or invalid.
 
+
 ## Problems installing the app in Teams
 
 ### 1. Missing entrypoint to upload custom app
@@ -41,6 +42,21 @@ Error while reading manifest.json: <validation error message>
 
 #### Fix
 Fix the reported `manifest.json` validation error. For more information, see the [manifest schema reference](https://docs.microsoft.com/en-us/microsoftteams/platform/resources/schema/manifest-schema) and the [Teams documentation](https://docs.microsoft.com/en-us/microsoftteams/platform/troubleshoot/troubleshoot#error-while-reading-manifestjson).
+
+
+## Problems using the app
+
+### 1. Signing in to the configuration app is blocked because tenant admin consent is required
+
+Your organization has likely restricted granting permissions to new applications (including permission to sign in a user). Many restrict approving new applications until they have been reviewed and approved by a tenant admin.
+
+#### Fix
+If you're not the tenant admin, follow your organization's policy for requesting access to new apps.
+
+If you're the tenant admin, allow users to sign in to the configuration app by granting consent. In the Azure portal, go to "App registrations" and click on the entry for the configuration app. Under “Manage”, click on “API permissions” and then "Grant admin consent for [tenant name]".
+
+![Grant admin consent](images/aad_grant_admin_consent_api.png)
+
 
 ## Didn't find your problem here?
 
