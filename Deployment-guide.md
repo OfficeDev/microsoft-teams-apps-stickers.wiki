@@ -81,7 +81,7 @@ At this point you have 3 unique GUIDs:
 
 ## Step 3: Finish setting up the configuration app
 
-1.	Note the location of the configuration app that you deployed, which is `https://[BaseResourceName]-config.azurewebites.net`. For example, if you chose “contosostickers” as the base name, the configuration app will be at `https://contosostickers-config.azurewebsites.net`.
+1.	Note the location of the configuration app that you deployed, which is `https://[BaseResourceName]-config.azurewebsites.net`. For example, if you chose “contosostickers” as the base name, the configuration app will be at `https://contosostickers-config.azurewebsites.net`.
 
 2.	Go back to the “App registrations” page at https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps. Select the configuration app that you created in Step 1.5.
 
